@@ -1,0 +1,10 @@
+{
+  "name": "arsenal",
+  "description": "Le chef d'orchestre : dit à Claude quel outil de l'Arsenal utiliser à chaque étape (créer un site, le designer, le tester, le sécuriser, le mettre en ligne).",
+  "version": "1.0.0",
+  "author": { "name": "Arsenal" },
+  "homepage": "https://github.com/max656128-star/arsenal-fr",
+  "repository": "https://github.com/max656128-star/arsenal-fr",
+  "license": "MIT",
+  "keywords": ["claude-code", "skills", "plugins", "site", "design", "starter"]
+}

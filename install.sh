@@ -1,0 +1,155 @@
+#!/usr/bin/env bash
+# Arsenal : installe les meilleurs plugins Claude Code en une commande.
+# Chaque plugin est installé depuis le dépôt de son auteur. Arsenal n'en héberge aucune copie.
+#
+# Utilisation :
+#   curl -fsSL https://raw.githubusercontent.com/max656128-star/arsenal-fr/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/max656128-star/arsenal-fr/main/install.sh | bash -s -- tout
+#   curl -fsSL https://raw.githubusercontent.com/max656128-star/arsenal-fr/main/install.sh | bash -s -- autres-ia cursor codex
+#
+# Packs : essentiel, site, pro, services, tout (par défaut : essentiel + site)
+
+set -u
+
+ARSENAL_REPO="max656128-star/arsenal-fr"
+BLINDAGE_REPO="max656128-star/blindage-fr"
+
+# pack|plugin@marketplace|dépôt de la marketplace
+PLUGINS="
+essentiel|superpowers@claude-plugins-official|anthropics/claude-plugins-official
+essentiel|frontend-design@claude-plugins-official|anthropics/claude-plugins-official
+essentiel|feature-dev@claude-plugins-official|anthropics/claude-plugins-official
+essentiel|code-review@claude-plugins-official|anthropics/claude-plugins-official
+essentiel|commit-commands@claude-plugins-official|anthropics/claude-plugins-official
+essentiel|security-guidance@claude-plugins-official|anthropics/claude-plugins-official
+essentiel|code-simplifier@claude-plugins-official|anthropics/claude-plugins-official
+essentiel|claude-md-management@claude-plugins-official|anthropics/claude-plugins-official
+essentiel|claude-code-setup@claude-plugins-official|anthropics/claude-plugins-official
+essentiel|skill-creator@claude-plugins-official|anthropics/claude-plugins-official
+essentiel|context7@claude-plugins-official|anthropics/claude-plugins-official
+essentiel|blindage@blindage-fr|${BLINDAGE_REPO}
+essentiel|arsenal@arsenal-fr|${ARSENAL_REPO}
+site|ui-ux-pro-max@ui-ux-pro-max-skill|nextlevelbuilder/ui-ux-pro-max-skill
+site|taste-skill@taste-skill|Leonxlnx/taste-skill
+site|impeccable@impeccable|pbakaus/impeccable
+site|emil@emilkowalski|emilkowalski/skills
+site|playwright@claude-plugins-official|anthropics/claude-plugins-official
+site|chrome-devtools-mcp@claude-plugins-official|anthropics/claude-plugins-official
+site|cloudflare@claude-plugins-official|anthropics/claude-plugins-official
+site|stripe@claude-plugins-official|anthropics/claude-plugins-official
+pro|pr-review-toolkit@claude-plugins-official|anthropics/claude-plugins-official
+pro|hookify@claude-plugins-official|anthropics/claude-plugins-official
+pro|mattpocock-skills@claude-plugins-official|anthropics/claude-plugins-official
+pro|claude-security@claude-plugins-official|anthropics/claude-plugins-official
+pro|document-skills@anthropic-agent-skills|anthropics/skills
+services|github@claude-plugins-official|anthropics/claude-plugins-official
+services|supabase@claude-plugins-official|anthropics/claude-plugins-official
+services|vercel@claude-plugins-official|anthropics/claude-plugins-official
+services|figma@claude-plugins-official|anthropics/claude-plugins-official
+services|sentry@claude-plugins-official|anthropics/claude-plugins-official
+"
+
+# Skills installés avec « npx skills » pour les autres IA (Cursor, Codex, Copilot, Gemini...)
+# dépôt|skills (séparés par des espaces, '*' = tous)
+OTHER_AI_SKILLS="
+anthropics/skills|frontend-design
+vercel-labs/agent-skills|web-design-guidelines react-best-practices
+Leonxlnx/taste-skill|design-taste-frontend
+emilkowalski/skills|*
+${BLINDAGE_REPO}|blindage
+"
+
+ok=0; failed=0; failed_list=""
+
+say()  { printf '%s\n' "$*"; }
+good() { printf '  \033[32m✔\033[0m %s\n' "$*"; }
+bad()  { printf '  \033[31m✘\033[0m %s\n' "$*"; }
+
+install_other_ai() {
+  set -f  # « * » doit rester littéral
+  shift
+  agents="$*"
+  [ -z "$agents" ] && agents="cursor codex github-copilot gemini-cli"
+  if ! command -v npx >/dev/null 2>&1; then
+    say "Node.js est nécessaire pour les autres IA : installe-le depuis https://nodejs.org puis relance."
+    exit 1
+  fi
+  say "Arsenal : installation des skills pour : $agents"
+  echo "$OTHER_AI_SKILLS" | while IFS='|' read -r repo skills; do
+    [ -z "$repo" ] && continue
+    # shellcheck disable=SC2086
+    if npx -y skills add "$repo" -g -a $agents -s $skills -y </dev/null; then
+      good "$repo"
+    else
+      bad "$repo"
+    fi
+  done
+  say "Terminé. Redémarre ton IA pour charger les skills."
+  exit 0
+}
+
+[ "${1:-}" = "autres-ia" ] && install_other_ai "$@"
+
+packs="${*:-essentiel site}"
+[ "$packs" = "tout" ] && packs="essentiel site pro services"
+
+for p in $packs; do
+  case "$p" in
+    essentiel|site|pro|services) ;;
+    *) say "Pack inconnu : $p (choix : essentiel, site, pro, services, tout, autres-ia)"; exit 1 ;;
+  esac
+done
+
+if ! command -v claude >/dev/null 2>&1; then
+  say "Claude Code n'est pas installé (commande « claude » introuvable)."
+  say "Installe-le d'abord : https://code.claude.com/docs"
+  exit 1
+fi
+
+say "Arsenal : installation des packs : $packs"
+say ""
+
+added=" "
+echo "$PLUGINS" | {
+  while IFS='|' read -r pack plugin market; do
+    [ -z "$pack" ] && continue
+    case " $packs " in *" $pack "*) ;; *) continue ;; esac
+
+    case "$added" in
+      *" $market "*) ;;
+      *)
+        claude plugin marketplace add "$market" </dev/null >/dev/null 2>&1
+        added="$added$market "
+        ;;
+    esac
+
+    if claude plugin install "$plugin" --scope user -y </dev/null >/dev/null 2>&1 \
+       || claude plugin install "$plugin" --scope user </dev/null >/dev/null 2>&1; then
+      good "$plugin"; ok=$((ok + 1))
+    else
+      bad "$plugin"; failed=$((failed + 1)); failed_list="$failed_list $plugin"
+    fi
+  done
+
+  case " $packs " in
+    *" site "*)
+      if command -v npx >/dev/null 2>&1; then
+        if npx -y skills add vercel-labs/agent-skills -g -a claude-code -s web-design-guidelines react-best-practices -y </dev/null >/dev/null 2>&1; then
+          good "web-design-guidelines + react-best-practices (Vercel)"; ok=$((ok + 1))
+        else
+          bad "web-design-guidelines + react-best-practices (Vercel)"; failed=$((failed + 1)); failed_list="$failed_list vercel-labs/agent-skills"
+        fi
+      else
+        say "  (skills Vercel ignorés : Node.js n'est pas installé)"
+      fi
+      ;;
+  esac
+
+  say ""
+  say "Installés : $ok   Échecs : $failed"
+  if [ "$failed" -gt 0 ]; then
+    say "Échecs :$failed_list"
+    say "Réessaie un par un dans Claude Code : /plugin install <nom>"
+  fi
+  say "Terminé. Redémarre Claude Code pour charger les plugins."
+}
