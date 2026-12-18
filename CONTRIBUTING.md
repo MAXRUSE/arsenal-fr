@@ -34,7 +34,7 @@ La liste existe à **4 endroits**, à garder identiques :
 | `README.md` | tableaux des packs |
 | `skills/arsenal/SKILL.md` | parcours et commandes d'installation |
 
-Et la version anglaise : dépôt [arsenal-en](https://github.com/max656128-star/arsenal-en). Chaque changement doit être fait dans les deux dépôts.
+Et la version anglaise : dépôt [arsenal-en](https://github.com/MAXRUSE/arsenal-en). Chaque changement doit être fait dans les deux dépôts.
 
 ## Règles
 

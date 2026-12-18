@@ -3,16 +3,16 @@
 # Chaque plugin est installé depuis le dépôt de son auteur. Arsenal n'en héberge aucune copie.
 #
 # Utilisation :
-#   curl -fsSL https://raw.githubusercontent.com/max656128-star/arsenal-fr/main/install.sh | bash
-#   curl -fsSL https://raw.githubusercontent.com/max656128-star/arsenal-fr/main/install.sh | bash -s -- tout
-#   curl -fsSL https://raw.githubusercontent.com/max656128-star/arsenal-fr/main/install.sh | bash -s -- autres-ia cursor codex
+#   curl -fsSL https://raw.githubusercontent.com/MAXRUSE/arsenal-fr/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/MAXRUSE/arsenal-fr/main/install.sh | bash -s -- tout
+#   curl -fsSL https://raw.githubusercontent.com/MAXRUSE/arsenal-fr/main/install.sh | bash -s -- autres-ia cursor codex
 #
 # Packs : essentiel, site, pro, services, tout (par défaut : essentiel + site)
 
 set -u
 
-ARSENAL_REPO="max656128-star/arsenal-fr"
-BLINDAGE_REPO="max656128-star/blindage-fr"
+ARSENAL_REPO="MAXRUSE/arsenal-fr"
+BLINDAGE_REPO="MAXRUSE/blindage-fr"
 
 # pack|plugin@marketplace|dépôt de la marketplace
 PLUGINS="

@@ -6,7 +6,7 @@
 
 Tu viens d'installer Claude Code ? Il te manque des outils ? Une commande, et tu as tout.
 
-**Français** · [English version](https://github.com/max656128-star/arsenal-en)
+**Français** · [English version](https://github.com/MAXRUSE/arsenal-en)
 
 [![Licence MIT](https://img.shields.io/badge/licence-MIT-2ea44f)](LICENSE)
 [![Plugins](https://img.shields.io/badge/plugins-39-blue)](#-ce-que-tu-installes)
@@ -24,13 +24,13 @@ Il faut que **Claude Code** soit déjà installé ([guide officiel](https://code
 **Windows** (PowerShell) :
 
 ```powershell
-irm https://raw.githubusercontent.com/max656128-star/arsenal-fr/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/MAXRUSE/arsenal-fr/main/install.ps1 | iex
 ```
 
 **Mac / Linux** (Terminal) :
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/max656128-star/arsenal-fr/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/MAXRUSE/arsenal-fr/main/install.sh | bash
 ```
 
 Ensuite, **redémarre Claude Code**. C'est tout.
@@ -43,7 +43,7 @@ Ensuite, **redémarre Claude Code**. C'est tout.
 Colle cette phrase dans Claude Code :
 
 ```text
-Installe l'Arsenal : lance le script d'installation de https://github.com/max656128-star/arsenal-fr adapté à mon système, puis dis-moi ce qui a été installé.
+Installe l'Arsenal : lance le script d'installation de https://github.com/MAXRUSE/arsenal-fr adapté à mon système, puis dis-moi ce qui a été installé.
 ```
 
 ---
@@ -76,7 +76,7 @@ Installe l'Arsenal : lance le script d'installation de https://github.com/max656
 | [`claude-code-setup`](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup) | Analyse ton projet et propose les bons réglages pour Claude Code | Anthropic |
 | [`skill-creator`](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/skill-creator) | Crée tes propres skills | Anthropic |
 | [`context7`](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/context7) | Donne à Claude la documentation à jour des bibliothèques (fini le code périmé) | Upstash |
-| [`blindage`](https://github.com/max656128-star/blindage-fr) | Audite, sécurise et fiabilise ton site, puis rend un rapport | Blindage |
+| [`blindage`](https://github.com/MAXRUSE/blindage-fr) | Audite, sécurise et fiabilise ton site, puis rend un rapport | Blindage |
 | [`i-have-adhd`](https://github.com/ayghri/i-have-adhd) | Claude donne la réponse d'abord, en étapes numérotées, sans blabla | ayghri |
 | [`ponytail`](https://github.com/DietrichGebert/ponytail) | Claude écrit le moins de code possible, sans couper la sécurité | Dietrich Gebert |
 | [`floorplan`](https://github.com/haydenschmitty/floorplan) | Dessine la carte de ton appli, expliquée avec des mots simples | Hayden Smith |
@@ -143,13 +143,13 @@ Packs possibles : `essentiel`, `site`, `pro`, `services`, `tout`.
 **Windows** :
 
 ```powershell
-& ([scriptblock]::Create((irm https://raw.githubusercontent.com/max656128-star/arsenal-fr/main/install.ps1))) tout
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/MAXRUSE/arsenal-fr/main/install.ps1))) tout
 ```
 
 **Mac / Linux** :
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/max656128-star/arsenal-fr/main/install.sh | bash -s -- tout
+curl -fsSL https://raw.githubusercontent.com/MAXRUSE/arsenal-fr/main/install.sh | bash -s -- tout
 ```
 
 Remplace `tout` par les packs que tu veux, séparés par des espaces : par exemple `essentiel pro`.
@@ -182,13 +182,13 @@ Il faut **Node.js** ([nodejs.org](https://nodejs.org)).
 **Windows** :
 
 ```powershell
-& ([scriptblock]::Create((irm https://raw.githubusercontent.com/max656128-star/arsenal-fr/main/install.ps1))) autres-ia cursor codex
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/MAXRUSE/arsenal-fr/main/install.ps1))) autres-ia cursor codex
 ```
 
 **Mac / Linux** :
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/max656128-star/arsenal-fr/main/install.sh | bash -s -- autres-ia cursor codex
+curl -fsSL https://raw.githubusercontent.com/MAXRUSE/arsenal-fr/main/install.sh | bash -s -- autres-ia cursor codex
 ```
 
 Remplace `cursor codex` par tes IA. Noms possibles : `cursor`, `codex`, `github-copilot`, `gemini-cli`, `cline`, `zed`… ([liste complète](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)). Sans nom, Arsenal installe pour Cursor, Codex, Copilot et Gemini.
@@ -211,7 +211,7 @@ La plupart des outils sont écrits en anglais. Cette version d'Arsenal s'en occu
 - Un texte nouveau ou rare peut rester en anglais. Rien n'est cassé.
 - Pour remettre l'anglais : désactive le plugin `arsenal`, puis lance `traduction/traduire.py --annuler`.
 
-Tu préfères tout en anglais ? Prends la [version anglaise](https://github.com/max656128-star/arsenal-en).
+Tu préfères tout en anglais ? Prends la [version anglaise](https://github.com/MAXRUSE/arsenal-en).
 
 ---
 
@@ -259,9 +259,9 @@ Tu connais un plugin qui mérite sa place ? Lis [CONTRIBUTING.md](CONTRIBUTING.m
 **Ajoute le badge à ton projet :**
 
 ```markdown
-[![Équipé avec Arsenal](https://img.shields.io/badge/%C3%A9quip%C3%A9%20avec-Arsenal-d97757)](https://github.com/max656128-star/arsenal-fr)
+[![Équipé avec Arsenal](https://img.shields.io/badge/%C3%A9quip%C3%A9%20avec-Arsenal-d97757)](https://github.com/MAXRUSE/arsenal-fr)
 ```
 
-[![Équipé avec Arsenal](https://img.shields.io/badge/%C3%A9quip%C3%A9%20avec-Arsenal-d97757)](https://github.com/max656128-star/arsenal-fr)
+[![Équipé avec Arsenal](https://img.shields.io/badge/%C3%A9quip%C3%A9%20avec-Arsenal-d97757)](https://github.com/MAXRUSE/arsenal-fr)
 
 </div>
