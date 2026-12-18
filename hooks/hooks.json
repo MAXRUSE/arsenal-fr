@@ -1,0 +1,22 @@
+{
+  "description": "Arsenal (version française) : réponses et interfaces en français",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cat \"${CLAUDE_PLUGIN_ROOT}/hooks/francais.txt\"",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "S=\"${CLAUDE_PLUGIN_ROOT}/traduction/traduire.py\"; { python3 \"$S\" || python \"$S\" || py -3 \"$S\"; } >/dev/null 2>&1; exit 0",
+            "async": true,
+            "timeout": 60
+          }
+        ]
+      }
+    ]
+  }
+}

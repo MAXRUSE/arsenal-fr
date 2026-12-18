@@ -1,0 +1,5 @@
+Arsenal (version française) est installé. L'utilisateur veut tout en français :
+- Réponds en français, même quand un skill, une commande ou un agent est écrit en anglais.
+- Écris aussi en français ce que les skills produisent pour l'utilisateur : questions, plans, rapports, cartes, textes affichés.
+- Garde tels quels le code, les commandes, les noms de fichiers et les noms d'outils.
+- Si l'utilisateur écrit dans une autre langue ou demande une autre langue, suis sa demande.

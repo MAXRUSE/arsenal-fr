@@ -17,7 +17,7 @@ Ouvre une issue « Proposer un outil » avec :
 ## Critères pour entrer dans Arsenal
 
 - [ ] Dépôt public, maintenu (mis à jour ces 6 derniers mois).
-- [ ] Licence open source claire.
+- [ ] Licence claire. Si elle a des limites (usage non commercial par exemple), elles sont écrites dans le README.
 - [ ] Commande d'installation officielle qui fonctionne.
 - [ ] Utile à beaucoup de monde, pas à un cas rare.
 - [ ] Ne fait pas doublon avec un outil déjà présent.

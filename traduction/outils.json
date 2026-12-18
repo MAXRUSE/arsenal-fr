@@ -1,0 +1,1061 @@
+{
+ "alexgreensh-token-optimizer/token-optimizer": {
+  "desktop/token-optimizer-desktop/src/ladder.ts": {
+   "textes": [
+    [
+     "` Renews ${when}.`",
+     "` Retour ${when}.`"
+    ],
+    [
+     "`${name} limit reached.`",
+     "`Limite ${name} atteinte.`"
+    ],
+    [
+     "`${name} limit ${Math.round(limit.percentUsed)}% used.`",
+     "`Limite ${name} : ${Math.round(limit.percentUsed)}% utilisés.`"
+    ],
+    [
+     "limitSentence('5-hour'",
+     "limitSentence('5 heures'"
+    ],
+    [
+     "limitSentence('Weekly'",
+     "limitSentence('de la semaine'"
+    ],
+    [
+     "`Quality slipped to ${gradeOf(q.score)}.`",
+     "`La qualité est tombée à ${gradeOf(q.score)}.`"
+    ],
+    [
+     "`Cache drops in ${clock(c.secondsLeft)}.`",
+     "`Le cache expire dans ${clock(c.secondsLeft)}.`"
+    ],
+    [
+     "`${head} Then the next message re-reads `",
+     "`${head} Ensuite, le prochain message relit `"
+    ],
+    [
+     "`${head} Then the next message re-reads the whole context.`",
+     "`${head} Ensuite, le prochain message relit tout le contexte.`"
+    ],
+    [
+     "`Compacts: ${q.compactions} (observing)`",
+     "`Compactions : ${q.compactions} (en observation)`"
+    ],
+    [
+     "'Cleaning up.'",
+     "'Nettoyage en cours.'"
+    ],
+    [
+     "'Saving checkpoint.'",
+     "'Sauvegarde en cours.'"
+    ],
+    [
+     "'Clearing.'",
+     "'Remise à zéro.'"
+    ],
+    [
+     "'Keeping the cache warm.'",
+     "'Maintien du cache en cours.'"
+    ],
+    [
+     "'Start fresh clears this conversation after saving a checkpoint.'",
+     "'Repartir à neuf efface cette conversation, après une sauvegarde.'"
+    ],
+    [
+     "'Click again to clear'",
+     "'Reclique pour effacer'"
+    ],
+    [
+     "'Checkpoint ready, it joins your first message.'",
+     "'Sauvegarde prête : elle sera ajoutée à ton premier message.'"
+    ],
+    [
+     "'Clean up'",
+     "'Nettoyer'"
+    ],
+    [
+     "'Clean up first'",
+     "'Nettoyer d’abord'"
+    ],
+    [
+     "'Cache is cold. Next message re-reads '",
+     "'Le cache a expiré. Le prochain message relit '"
+    ],
+    [
+     "' at full price.'",
+     "' au prix fort.'"
+    ],
+    [
+     "'Cache is cold. Next message re-reads the whole context at full price.'",
+     "'Le cache a expiré. Le prochain message relit tout le contexte au prix fort.'"
+    ],
+    [
+     "' Cleaning up first makes later messages cheaper.'",
+     "' Nettoyer d’abord rend les messages suivants moins chers.'"
+    ],
+    [
+     "'Cache drops soon.'",
+     "'Le cache expire bientôt.'"
+    ],
+    [
+     "'Keep warm'",
+     "'Garder le cache'"
+    ],
+    [
+     "'All clear.'",
+     "'Tout va bien.'"
+    ]
+   ]
+  },
+  "desktop/token-optimizer-desktop/src/marks.ts": {
+   "textes": [
+    [
+     "'an estimate'",
+     "'une estimation'"
+    ],
+    [
+     "'an estimate, lifetime not measured yet'",
+     "'une estimation, durée pas encore mesurée'"
+    ],
+    [
+     "'about to drop'",
+     "'bientôt expiré'"
+    ],
+    [
+     "'Cache refreshing while the turn runs'",
+     "'Cache actualisé pendant le travail'"
+    ],
+    [
+     "'Cache warm-up running'",
+     "'Maintien du cache en cours'"
+    ],
+    [
+     "'Cache clock starts after the first reply'",
+     "'Le compteur du cache démarre après la première réponse'"
+    ],
+    [
+     "'Quality not measured yet'",
+     "'Qualité pas encore mesurée'"
+    ],
+    [
+     "'Context fill not reported yet'",
+     "'Remplissage du contexte pas encore connu'"
+    ],
+    [
+     "'Keep warm'",
+     "'Garder le cache'"
+    ],
+    [
+     "'Drops soon'",
+     "'Expire bientôt'"
+    ],
+    [
+     "'Then the next message re-reads '",
+     "'Ensuite, le prochain message relit '"
+    ],
+    [
+     "'Click Keep warm now.'",
+     "'Clique maintenant sur « Garder le cache ».'"
+    ],
+    [
+     "'Reply now; after the drop, Clean up first makes the next read cheaper.'",
+     "'Réponds maintenant ; après l’expiration, « Nettoyer d’abord » rend la suite moins chère.'"
+    ],
+    [
+     "'Cache is cold'",
+     "'Le cache a expiré'"
+    ],
+    [
+     "'Next message re-reads '",
+     "'Le prochain message relit '"
+    ],
+    [
+     "' at full price.'",
+     "' au prix fort.'"
+    ],
+    [
+     "'Next message re-reads the whole context at full price.'",
+     "'Le prochain message relit tout le contexte au prix fort.'"
+    ],
+    [
+     "'Clean up first re-reads it once and makes later messages cheaper.'",
+     "'« Nettoyer d’abord » le relit une fois et rend les messages suivants moins chers.'"
+    ],
+    [
+     "'Clean up first'",
+     "'Nettoyer d’abord'"
+    ],
+    [
+     "'Refreshing'",
+     "'Actualisation'"
+    ],
+    [
+     "'Every request in this turn keeps the cache warm.'",
+     "'Chaque étape de ce travail garde le cache actif.'"
+    ],
+    [
+     "'Keeping warm'",
+     "'Maintien du cache'"
+    ],
+    [
+     "'A one-line warm-up is running.'",
+     "'Un petit message garde le cache actif.'"
+    ],
+    [
+     "'Not started'",
+     "'Pas commencé'"
+    ],
+    [
+     "'The clock starts after the first reply.'",
+     "'Le compteur démarre après la première réponse.'"
+    ],
+    [
+     "'Renewal time not reported.'",
+     "'Heure de retour inconnue.'"
+    ],
+    [
+     "'Clean up frees context sooner.'",
+     "'« Nettoyer » libère de la place plus tôt.'"
+    ],
+    [
+     "'Clean up'",
+     "'Nettoyer'"
+    ],
+    [
+     "'Click again to clear'",
+     "'Reclique pour effacer'"
+    ],
+    [
+     "'Start fresh'",
+     "'Repartir à neuf'"
+    ],
+    [
+     "' Nothing is dragging it down.'",
+     "' Rien ne la fait baisser.'"
+    ],
+    [
+     "'Clean up compacts and keeps your direction; Start fresh keeps a checkpoint first.'",
+     "'« Nettoyer » compacte sans perdre le fil ; « Repartir à neuf » sauvegarde d’abord.'"
+    ],
+    [
+     "'Quality --'",
+     "'Qualité --'"
+    ],
+    [
+     "'The score appears after the first tool call.'",
+     "'La note apparaît après la première action.'"
+    ],
+    [
+     "'Near full, auto-compact may lose details; Clean up compacts sooner and keeps your direction.'",
+     "'Presque plein, la compaction automatique peut perdre des détails ; « Nettoyer » compacte plus tôt sans perdre le fil.'"
+    ],
+    [
+     "'Quality holds best under half full.'",
+     "'La qualité est meilleure sous la moitié.'"
+    ],
+    [
+     "'Past 80%, Clean up compacts and keeps your direction.'",
+     "'Après 80 %, « Nettoyer » compacte sans perdre le fil.'"
+    ],
+    [
+     "'Context --'",
+     "'Contexte --'"
+    ],
+    [
+     "'The fill appears after the first reply.'",
+     "'Le remplissage apparaît après la première réponse.'"
+    ],
+    [
+     "'Savings appear once Token Optimizer has measured some.'",
+     "'Les économies s’affichent dès que Token Optimizer en a mesuré.'"
+    ],
+    [
+     "' tool'",
+     "' outil'"
+    ],
+    [
+     "' tools'",
+     "' outils'"
+    ],
+    [
+     "' compacted'",
+     "' compacté'"
+    ],
+    [
+     "'Checkpoint '",
+     "'Sauvegarde '"
+    ],
+    [
+     "'Earlier checkpoint '",
+     "'Ancienne sauvegarde '"
+    ],
+    [
+     "'No checkpoint yet'",
+     "'Pas encore de sauvegarde'"
+    ],
+    [
+     "? 'warm' : 'bientôt expiré'",
+     "? 'chaud' : 'bientôt expiré'"
+    ],
+    [
+     "`Cache ${word}, ${minutes(left)} left, ${est}`",
+     "`Cache ${word}, encore ${minutes(left)}, ${est}`"
+    ],
+    [
+     "`Cache cold, ${est}`",
+     "`Cache expiré, ${est}`"
+    ],
+    [
+     "value: 'cold'",
+     "value: 'expiré'"
+    ],
+    [
+     "'5-hour' : 'Weekly'",
+     "'5 heures' : 'de la semaine'"
+    ],
+    [
+     "'5 hours' : 'week'",
+     "'5 heures' : 'semaine'"
+    ],
+    [
+     "`${name} limit ${p}% used` + (when ? `, renews ${when}` : '')",
+     "`Limite ${name} : ${p}% utilisés` + (when ? `, retour ${when}` : '')"
+    ],
+    [
+     "label: 'quality'",
+     "label: 'qualité'"
+    ],
+    [
+     "label: 'context'",
+     "label: 'contexte'"
+    ],
+    [
+     "`Quality grade ${gradeOf(q.score)}, score ${Math.round(q.score)} of 100`",
+     "`Qualité ${gradeOf(q.score)}, note ${Math.round(q.score)} sur 100`"
+    ],
+    [
+     "`Context ${Math.round(p)}% full`",
+     "`Contexte rempli à ${Math.round(p)}%`"
+    ],
+    [
+     "` The clock is ${estimateNote(c)}.`",
+     "` Le temps affiché est ${estimateNote(c)}.`"
+    ],
+    [
+     "`Warm for ${left}`",
+     "`Actif encore ${left}`"
+    ],
+    [
+     "`Messages re-read ${stake != null ? `${tokens(stake)} tokens` : 'the context'} at a tenth of the price.${est}`",
+     "`Les messages relisent ${stake != null ? `${tokens(stake)} tokens` : 'le contexte'} dix fois moins cher.${est}`"
+    ],
+    [
+     "`Reply within ${left} or click Keep warm before a break.`",
+     "`Réponds dans les ${left}, ou clique sur « Garder le cache » avant une pause.`"
+    ],
+    [
+     "`Reply within ${left} to keep it warm.`",
+     "`Réponds dans les ${left} pour le garder actif.`"
+    ],
+    [
+     "`Drops in ${left}`",
+     "`Expire dans ${left}`"
+    ],
+    [
+     "` at full price.${est}`",
+     "` au prix fort.${est}`"
+    ],
+    [
+     "`Then the next message re-reads the whole context at full price.${est}`",
+     "`Ensuite, le prochain message relit tout le contexte au prix fort.${est}`"
+    ],
+    [
+     "`${name} limit · ${p}% used`",
+     "`Limite ${name} · ${p}% utilisés`"
+    ],
+    [
+     "`Resets ${when}, ${relative(at, now)}.`",
+     "`Retour ${when}, ${relative(at, now)}.`"
+    ],
+    [
+     "`Quality ${gradeOf(q.score)} ${Math.round(q.score)}`",
+     "`Qualité ${gradeOf(q.score)} ${Math.round(q.score)}`"
+    ],
+    [
+     "`How clean Claude's working context is, 0 to 100.${q.drag ? ` Biggest drag: ${q.drag}.`",
+     "`À quel point le contexte de Claude est propre, de 0 à 100.${q.drag ? ` Plus gros frein : ${q.drag}.`"
+    ],
+    [
+     "${tokens(s.contextWindow)} before auto-compact`",
+     "${tokens(s.contextWindow)} avant la compaction automatique`"
+    ],
+    [
+     "`${tokens(s.contextTokens)} of ${",
+     "`${tokens(s.contextTokens)} sur ${"
+    ],
+    [
+     "% of the ${tokens(model)} model window.`",
+     "% de la fenêtre de ${tokens(model)} du modèle.`"
+    ],
+    [
+     "')} saved`",
+     "')} économisés`"
+    ],
+    [
+     "} · week`",
+     "} · semaine`"
+    ],
+    [
+     "} · 30d`",
+     "} · 30 j`"
+    ],
+    [
+     "} kept out · 30d`",
+     "} évités · 30 j`"
+    ],
+    [
+     "} saved in 30 days`",
+     "} économisés en 30 jours`"
+    ],
+    [
+     "} saved this week`",
+     "} économisés cette semaine`"
+    ]
+   ]
+  },
+  "desktop/token-optimizer-desktop/src/format.ts": {
+   "textes": [
+    [
+     "`Last updated ${ago(computedAt * 1000, nowMs)}. Will try again later.`",
+     "`Dernière mise à jour ${ago(computedAt * 1000, nowMs)}. Nouvel essai plus tard.`"
+    ],
+    [
+     "return `${Math.ceil(s / 60)}m`",
+     "return `${Math.ceil(s / 60)} min`"
+    ],
+    [
+     "'in under a minute'",
+     "'dans moins d’une minute'"
+    ],
+    [
+     "'in 1 minute' : `in ${mins} minutes`",
+     "'dans 1 minute' : `dans ${mins} minutes`"
+    ],
+    [
+     "`in ${Math.floor(mins / 60)}h`",
+     "`dans ${Math.floor(mins / 60)} h`"
+    ],
+    [
+     "`in ${Math.floor(mins / 60)}h ${String(m).padStart(2, '0')}m`",
+     "`dans ${Math.floor(mins / 60)} h ${String(m).padStart(2, '0')}`"
+    ],
+    [
+     "'in 1 day' : `in 1 day ${h}h`",
+     "'dans 1 jour' : `dans 1 jour et ${h} h`"
+    ],
+    [
+     "`in ${days} days`",
+     "`dans ${days} jours`"
+    ],
+    [
+     "'just now'",
+     "'à l’instant'"
+    ],
+    [
+     "`${mins}m ago`",
+     "`il y a ${mins} min`"
+    ],
+    [
+     "`${Math.floor(mins / 60)}h ago` : `${Math.floor(mins / 60)}h ${m}m ago`",
+     "`il y a ${Math.floor(mins / 60)} h` : `il y a ${Math.floor(mins / 60)} h ${String(m).padStart(2, '0')}`"
+    ],
+    [
+     "'1 day ago' : `${days} days ago`",
+     "'il y a 1 jour' : `il y a ${days} jours`"
+    ],
+    [
+     "'under 1m'",
+     "'moins de 1 min'"
+    ],
+    [
+     "if (mins < 60) return `${mins}m`",
+     "if (mins < 60) return `${mins} min`"
+    ],
+    [
+     "return `${Math.floor(mins / 60)}h ${mins % 60}m`",
+     "return `${Math.floor(mins / 60)} h ${String(mins % 60).padStart(2, '0')}`"
+    ],
+    [
+     "const { timeZone, locale, hourCycle } = opts",
+     "const { timeZone, locale = 'fr-FR', hourCycle } = opts"
+    ],
+    [
+     "`today at ${time}`",
+     "`aujourd’hui à ${time}`"
+    ],
+    [
+     "`tomorrow at ${time}`",
+     "`demain à ${time}`"
+    ],
+    [
+     "`${weekday}, ${month} ${day} at ${time}`",
+     "`${weekday} ${day} ${month} à ${time}`"
+    ],
+    [
+     "r.startsWith('today ') ? r.slice('today '.length)",
+     "r.startsWith('aujourd’hui ') ? r.slice('aujourd’hui '.length)"
+    ]
+   ]
+  },
+  "desktop/token-optimizer-desktop/src/actions.ts": {
+   "textes": [
+    [
+     "'Opening the dashboard.'",
+     "'Ouverture du tableau de bord.'"
+    ],
+    [
+     "'Could not open the dashboard.'",
+     "'Impossible d’ouvrir le tableau de bord.'"
+    ],
+    [
+     "'Clean up could not confirm a compaction.'",
+     "'Nettoyage : compaction non confirmée.'"
+    ],
+    [
+     "'its save never finished'",
+     "'la sauvegarde ne s’est jamais terminée'"
+    ],
+    [
+     "'it is more than 10 minutes old'",
+     "'elle a plus de 10 minutes'"
+    ],
+    [
+     "'the checkpoint could not be saved'",
+     "'la sauvegarde a échoué'"
+    ],
+    [
+     "'the saved checkpoint could not be read'",
+     "'la sauvegarde est illisible'"
+    ],
+    [
+     "'the checkpoint came out empty'",
+     "'la sauvegarde est vide'"
+    ],
+    [
+     "'the hand-off text could not be built'",
+     "'le texte de reprise n’a pas pu être créé'"
+    ],
+    [
+     "'the hand-off text came out empty'",
+     "'le texte de reprise est vide'"
+    ],
+    [
+     "'no working Python 3 was found (the Microsoft Store python shortcuts are not one; install Python 3 from python.org)'",
+     "'Python 3 est introuvable (le raccourci du Microsoft Store ne suffit pas : installe Python 3 depuis python.org)'"
+    ],
+    [
+     "`Clean up skipped: ${",
+     "`Nettoyage annulé : ${"
+    ],
+    [
+     "`Keep warm did not run: ${o.reason}.`",
+     "`Le maintien du cache n’a pas marché : ${o.reason}.`"
+    ],
+    [
+     "`The cache had already dropped, so the warm-up re-read ${tokens(o.contextTokens)} tokens at full price.`",
+     "`Le cache avait déjà expiré : ${tokens(o.contextTokens)} tokens ont été relus au prix fort.`"
+    ],
+    [
+     "`: re-read ${tokens(o.cacheRead)} tokens from the cache at a tenth of the price`",
+     "` : ${tokens(o.cacheRead)} tokens relus dix fois moins cher`"
+    ],
+    [
+     "` The clock is back to ${Math.round(o.lifetimeS / 60)}m.`",
+     "` Le compteur repart à ${Math.round(o.lifetimeS / 60)} min.`"
+    ],
+    [
+     "`Cache kept warm${read}.${clock}`",
+     "`Cache gardé actif${read}.${clock}`"
+    ]
+   ]
+  },
+  "desktop/token-optimizer-desktop/src/band.tsx": {
+   "textes": [
+    [
+     "'Still counting savings.'",
+     "'Calcul des économies en cours.'"
+    ],
+    [
+     "'Savings appear once Token Optimizer has measured some.'",
+     "'Les économies s’affichent dès que Token Optimizer en a mesuré.'"
+    ],
+    [
+     "label=\"Keep warm\"",
+     "label=\"Garder le cache\""
+    ],
+    [
+     "label=\"Dashboard ↗\"",
+     "label=\"Tableau de bord ↗\""
+    ]
+   ]
+  },
+  "desktop/token-optimizer-desktop/src/icons.ts": {
+   "textes": [
+    [
+     "branch: 'Branch'",
+     "branch: 'Branche'"
+    ],
+    [
+     "clock: 'Clock'",
+     "clock: 'Horloge'"
+    ],
+    [
+     "tool: 'Tool calls'",
+     "tool: 'Outils utilisés'"
+    ],
+    [
+     "bookmark: 'Checkpoint'",
+     "bookmark: 'Sauvegarde'"
+    ],
+    [
+     "cold: 'Cold cache'",
+     "cold: 'Cache expiré'"
+    ],
+    [
+     "hourglass: 'Cache countdown'",
+     "hourglass: 'Temps restant du cache'"
+    ],
+    [
+     "gauge: 'Gauge'",
+     "gauge: 'Jauge'"
+    ],
+    [
+     "check: 'All clear'",
+     "check: 'Tout va bien'"
+    ],
+    [
+     "slip: 'Quality slipping'",
+     "slip: 'La qualité baisse'"
+    ],
+    [
+     "saved: 'Tokens saved'",
+     "saved: 'Tokens économisés'"
+    ]
+   ]
+  },
+  "desktop/token-optimizer-desktop/src/clawd.ts": {
+   "textes": [
+    [
+     "'Clawd: waking up'",
+     "'Clawd : se réveille'"
+    ],
+    [
+     "'Clawd: watching'",
+     "'Clawd : regarde'"
+    ],
+    [
+     "'Clawd: thinking'",
+     "'Clawd : réfléchit'"
+    ],
+    [
+     "'Clawd: reading'",
+     "'Clawd : lit'"
+    ],
+    [
+     "'Clawd: typing'",
+     "'Clawd : tape'"
+    ],
+    [
+     "'Clawd: heavy lifting'",
+     "'Clawd : porte lourd'"
+    ],
+    [
+     "'Clawd: needs you'",
+     "'Clawd : a besoin de toi'"
+    ],
+    [
+     "'Clawd: writing'",
+     "'Clawd : écrit'"
+    ],
+    [
+     "'Clawd: compacting'",
+     "'Clawd : compacte'"
+    ],
+    [
+     "'Clawd: done'",
+     "'Clawd : a fini'"
+    ],
+    [
+     "'Clawd: stopped'",
+     "'Clawd : arrêté'"
+    ],
+    [
+     "'Clawd: dizzy'",
+     "'Clawd : a la tête qui tourne'"
+    ],
+    [
+     "'Clawd: cold'",
+     "'Clawd : a froid'"
+    ],
+    [
+     "'Clawd: napping'",
+     "'Clawd : fait la sieste'"
+    ]
+   ]
+  },
+  "desktop/token-optimizer-desktop/src/parse.ts": {
+   "textes": [
+    [
+     "'bloated tool results'",
+     "'résultats d’outils trop lourds'"
+    ],
+    [
+     "'stale file reads'",
+     "'lectures périmées'"
+    ],
+    [
+     "'repeated system reminders'",
+     "'rappels système répétés'"
+    ],
+    [
+     "'files re-read in loops'",
+     "'fichiers relus en boucle'"
+    ]
+   ]
+  },
+  "desktop/token-optimizer-desktop/src/autowarm.ts": {
+   "textes": [
+    [
+     "'Automatic keep-warm stopped for this session: the warm-up did not read the cache.'",
+     "'Maintien automatique du cache arrêté pour cette session : le cache n’a pas été lu.'"
+    ],
+    [
+     "'Headless keep-warm stopped for this installation: a warm-up failed the cache proof.'",
+     "'Maintien du cache en arrière-plan arrêté : une vérification du cache a échoué.'"
+    ]
+   ]
+  },
+  "desktop/token-optimizer-desktop/hooks/data.ts": {
+   "textes": [
+    [
+     "'Token Optimizer not found'",
+     "'Token Optimizer introuvable'"
+    ],
+    [
+     "'Token Optimizer needs Python 3 to measure savings.'",
+     "'Token Optimizer a besoin de Python 3 pour mesurer les économies.'"
+    ],
+    [
+     "'Update Token Optimizer to see savings.'",
+     "'Mets à jour Token Optimizer pour voir les économies.'"
+    ]
+   ]
+  },
+  "desktop/token-optimizer-desktop/hooks/register.tsx": {
+   "textes": [
+    [
+     "'Still finishing the last clean-up.'",
+     "'Le dernier nettoyage n’est pas fini.'"
+    ],
+    [
+     "'Still clearing.'",
+     "'Remise à zéro en cours.'"
+    ],
+    [
+     "'Start fresh clears when the current turn ends.'",
+     "'Remise à zéro dès que Claude a fini.'"
+    ],
+    [
+     "'Clean up waits until the turn finishes.'",
+     "'Le nettoyage attend que Claude ait fini.'"
+    ],
+    [
+     "'it could not be recorded'",
+     "'enregistrement impossible'"
+    ],
+    [
+     "'Cleaned up.'",
+     "'Nettoyé.'"
+    ],
+    [
+     "'Keep warm waits until the turn finishes.'",
+     "'Le maintien du cache attend que Claude ait fini.'"
+    ],
+    [
+     "'The cache is too close to dropping to keep it warm.'",
+     "'Le cache va expirer trop vite pour être gardé.'"
+    ],
+    [
+     "'Keep warm did not run: its cost could not be reserved.'",
+     "'Le maintien du cache n’a pas marché : coût non réservé.'"
+    ],
+    [
+     "'Warm-up cost could not be recorded in Token Optimizer.'",
+     "'Le coût du maintien du cache n’a pas pu être enregistré.'"
+    ],
+    [
+     "'the request failed'",
+     "'la demande a échoué'"
+    ],
+    [
+     "'Start fresh waits until the turn finishes.'",
+     "'Repartir à neuf attend que Claude ait fini.'"
+    ],
+    [
+     "'Start fresh stopped: no session to save. Nothing was cleared.'",
+     "'Arrêté : aucune session à sauvegarder. Rien n’a été effacé.'"
+    ],
+    [
+     "'Token Optimizer was not found'",
+     "'Token Optimizer est introuvable'"
+    ],
+    [
+     "'Start fresh stopped: the session changed.'",
+     "'Arrêté : la session a changé.'"
+    ],
+    [
+     "'the last clean-up is still running'",
+     "'le dernier nettoyage tourne encore'"
+    ],
+    [
+     "'the last clear is still running'",
+     "'la dernière remise à zéro tourne encore'"
+    ],
+    [
+     "'the hand-off could not be kept on disk'",
+     "'la reprise n’a pas pu être enregistrée'"
+    ],
+    [
+     "'Start fresh could not clear. Your conversation is unchanged.'",
+     "'La remise à zéro a échoué. Ta conversation n’a pas changé.'"
+    ],
+    [
+     "'That did not work. Try again in a moment.'",
+     "'Ça n’a pas marché. Réessaie dans un instant.'"
+    ],
+    [
+     "  clean: 'Clean up',",
+     "  clean: 'Nettoyer',"
+    ],
+    [
+     "'fresh-capture': 'Start fresh'",
+     "'fresh-capture': 'Repartir à neuf'"
+    ],
+    [
+     "'fresh-clear': 'Start fresh'",
+     "'fresh-clear': 'Repartir à neuf'"
+    ],
+    [
+     "dashboard: 'Opening the dashboard'",
+     "dashboard: 'Ouverture du tableau de bord'"
+    ],
+    [
+     "`${BUSY_WORDS[busy]} timed out.`",
+     "`${BUSY_WORDS[busy]} : trop long, abandonné.`"
+    ],
+    [
+     "`Clean up skipped: ${",
+     "`Nettoyage annulé : ${"
+    ],
+    [
+     "`Start fresh stopped: ${reason}. Nothing was cleared.`",
+     "`Arrêté : ${reason}. Rien n’a été effacé.`"
+    ],
+    [
+     "`Start fresh stopped: ${(",
+     "`Arrêté : ${("
+    ],
+    [
+     "}. Nothing was cleared.`",
+     "}. Rien n’a été effacé.`"
+    ],
+    [
+     "`Start fresh's saved hand-off was discarded: ${fate.drop}.`",
+     "`La reprise sauvegardée a été jetée : ${fate.drop}.`"
+    ],
+    [
+     "`Start fresh's hand-off could not be kept. The checkpoint is still at ${",
+     "`La reprise n’a pas pu être gardée. La sauvegarde est ici : ${"
+    ]
+   ]
+  },
+  "skills/token-optimizer/scripts/_measure/savings_headline.py": {
+   "textes": [
+    [
+     "\"Saved {} this week\"",
+     "\"{} économisés cette semaine\""
+    ],
+    [
+     "\"{} saved this week\"",
+     "\"{} économisés cette semaine\""
+    ],
+    [
+     "\"Saved {} in the last 30 days\"",
+     "\"{} économisés en 30 jours\""
+    ],
+    [
+     "\"{} saved in the last 30 days\"",
+     "\"{} économisés ces 30 derniers jours\""
+    ],
+    [
+     "\" · {} kept out\"",
+     "\" · {} évités\""
+    ],
+    [
+     "\" · {} tokens kept out of context\"",
+     "\" · {} tokens gardés hors du contexte\""
+    ],
+    [
+     "\"{} tokens kept out of context\"",
+     "\"{} tokens gardés hors du contexte\""
+    ]
+   ]
+  },
+  "skills/token-optimizer/scripts/_measure/counted_headline.py": {
+   "textes": [
+    [
+     "\"under $1\"",
+     "\"moins de $1\""
+    ],
+    [
+     "day.strftime(\"%b %Y\") if day and not overall else \"install\"",
+     "(\"le \" + day.strftime(\"%d/%m/%Y\")) if day and not overall else \"l’installation\""
+    ],
+    [
+     "f\"{day:%b} {day.day}, {day.year}\" if day else \"install\"",
+     "f\"le {day:%d/%m/%Y}\" if day else \"l’installation\""
+    ],
+    [
+     "\"saved\" if overall else \"counted\"",
+     "\"économisés\" if overall else \"comptés\""
+    ],
+    [
+     "f\"Saved {amount} since {short_since}\"",
+     "f\"{amount} économisés depuis {short_since}\""
+    ],
+    [
+     "f\"{amount} {long_verb} since {long_since}\"",
+     "f\"{amount} {long_verb} depuis {long_since}\""
+    ],
+    [
+     "f\" (corrected {",
+     "f\" (corrigé {"
+    ]
+   ]
+  },
+  "skills/token-optimizer/assets/dashboard.html": {
+   "page": "token-optimizer.json"
+  }
+ },
+ "ponytail/ponytail": {
+  "hooks/band/register.tsx": {
+   "textes": [
+    [
+     "label=\"Review\"",
+     "label=\"Relire\""
+    ],
+    [
+     "label=\"Audit\"",
+     "label=\"Auditer\""
+    ],
+    [
+     "label=\"Board\"",
+     "label=\"Tableau\""
+    ],
+    [
+     "label=\"Details\"",
+     "label=\"Détails\""
+    ],
+    [
+     "label=\"Copy\"",
+     "label=\"Copier\""
+    ],
+    [
+     "label=\"Compact\"",
+     "label=\"Réduire\""
+    ],
+    [
+     "} failed`",
+     "} ratés`"
+    ],
+    [
+     "'no test since change'",
+     "'pas testé depuis le changement'"
+    ],
+    [
+     ">last ${last",
+     ">dernier ${last"
+    ],
+    [
+     "% reuse<",
+     "% réutilisé<"
+    ],
+    [
+     "} callers open<",
+     "} appels à vérifier<"
+    ],
+    [
+     "label: 'cost'",
+     "label: 'coût'"
+    ],
+    [
+     "`last $${last",
+     "`dernier $${last"
+    ],
+    [
+     "'turn' : 'turns'",
+     "'tour' : 'tours'"
+    ],
+    [
+     "label: 'agent time'",
+     "label: 'temps de travail'"
+    ],
+    [
+     "} / turn`",
+     "} / tour`"
+    ],
+    [
+     "label: 'reuse'",
+     "label: 'réutilisé'"
+    ],
+    [
+     "label: 'callers'",
+     "label: 'appels'"
+    ],
+    [
+     "} open`",
+     "} à vérifier`"
+    ],
+    [
+     "'after last change'",
+     "'après le dernier changement'"
+    ],
+    [
+     "'last run'",
+     "'dernier essai'"
+    ],
+    [
+     "'code changed since'",
+     "'code modifié depuis'"
+    ],
+    [
+     "'ponytail band: could not open the board'",
+     "'ponytail : impossible d’ouvrir le tableau'"
+    ],
+    [
+     "'Task copied as Markdown'",
+     "'Tâche copiée en Markdown'"
+    ],
+    [
+     "`Copy failed: ${",
+     "`Copie ratée : ${"
+    ]
+   ]
+  },
+  "hooks/band/board.ts": {
+   "page": "ponytail.json",
+   "gabarit_js": true
+  }
+ }
+}

@@ -3,14 +3,14 @@
   "owner": { "name": "Arsenal" },
   "metadata": {
     "description": "Arsenal : les meilleurs plugins Claude Code, installés en une commande.",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "arsenal",
       "source": "./",
       "description": "Le chef d'orchestre : dit à Claude quel outil de l'Arsenal utiliser à chaque étape (créer un site, le designer, le tester, le sécuriser, le mettre en ligne).",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "category": "productivity"
     }
   ]

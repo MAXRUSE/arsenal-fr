@@ -31,6 +31,7 @@ Tu as accès à une boîte à outils installée avec Arsenal. Ton rôle : **util
 | 11. Paiement | Intégrer Stripe proprement | `stripe` |
 | 12. Mise en ligne | Déployer sur Cloudflare (gratuit) | `cloudflare` |
 | 13. Sauvegarde | Commit, push, pull request | `commit-commands` |
+| 14. Lancement | Faire une vidéo de présentation du site | `brag` |
 
 Adapte le parcours : si l'utilisateur a déjà un site, commence à l'étape 5.
 
@@ -46,6 +47,13 @@ Adapte le parcours : si l'utilisateur a déjà un site, commence à l'étape 5.
 | Un audit de sécurité très poussé | `claude-security` |
 | Créer un Word, un PDF, un PowerPoint, un Excel | `document-skills` |
 | Travailler proprement en TypeScript, en TDD | `mattpocock-skills` |
+| Des réponses courtes, la réponse d'abord, étape par étape | `i-have-adhd` |
+| Moins de code, plus simple | `ponytail` |
+| Comprendre comment son application marche | `floorplan` |
+| Une interface React (tableau de bord, application) avec des composants prêts | `astryx` (pour un site vitrine, préfère `frontend-design`) |
+| Économiser des tokens, voir la qualité du contexte | `token-optimizer` |
+| Que Claude se souvienne des sessions passées | `claude-mem` |
+| Comprendre et refaire une vidéo | `rea-video` |
 
 ## Installer ce qui manque
 
@@ -60,6 +68,14 @@ Dans Claude Code :
 | `impeccable` | `/plugin marketplace add pbakaus/impeccable` puis `/plugin install impeccable@impeccable` |
 | `emil` | `/plugin marketplace add emilkowalski/skills` puis `/plugin install emil@emilkowalski` |
 | `document-skills` | `/plugin marketplace add anthropics/skills` puis `/plugin install document-skills@anthropic-agent-skills` |
+| `i-have-adhd` | `/plugin marketplace add ayghri/i-have-adhd` puis `/plugin install i-have-adhd@i-have-adhd` |
+| `ponytail` | `/plugin marketplace add DietrichGebert/ponytail` puis `/plugin install ponytail@ponytail` |
+| `floorplan` | `/plugin marketplace add haydenschmitty/floorplan` puis `/plugin install floorplan@floorplan` |
+| `token-optimizer` | `/plugin marketplace add alexgreensh/token-optimizer` puis `/plugin install token-optimizer@alexgreensh-token-optimizer` |
+| `astryx` | `/plugin marketplace add meta/astryx` puis `/plugin install astryx@astryx` |
+| `brag` | `/plugin marketplace add latent-spaces/brag` puis `/plugin install brag@brag` |
+| `claude-mem` | `/plugin marketplace add thedotmack/claude-mem` puis `/plugin install claude-mem@thedotmack` |
+| `rea-video` | `/plugin marketplace add JuneYaooo/rea-video` puis `/plugin install rea-video@rea-video` |
 | `web-design-guidelines` | `npx skills add vercel-labs/agent-skills --skill web-design-guidelines -a claude-code` (dans un terminal) |
 
 Tout installer d'un coup : voir https://github.com/max656128-star/arsenal-fr
