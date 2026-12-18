@@ -96,13 +96,13 @@ Installe l'Arsenal : lance le script d'installation de https://github.com/MAXRUS
 | [`astryx`](https://github.com/meta/astryx) | Construit des interfaces React avec le design system de Meta | Meta |
 | [`brag`](https://github.com/latent-spaces/brag) | Transforme ton projet en vidéo de lancement, avec la musique | latent-spaces |
 | [`web-design-guidelines`](https://github.com/vercel-labs/agent-skills) | Vérifie l'accessibilité, l'UX et la performance avant la mise en ligne | Vercel |
-| [`react-best-practices`](https://github.com/vercel-labs/agent-skills) | Les bonnes pratiques React / Next.js pour un site rapide | Vercel |
+| [`vercel-react-best-practices`](https://github.com/vercel-labs/agent-skills) | Les bonnes pratiques React / Next.js pour un site rapide | Vercel |
 | [`playwright`](https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/playwright) | Claude ouvre ton site dans un vrai navigateur et le teste | Microsoft |
 | [`chrome-devtools-mcp`](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Claude inspecte ton site dans Chrome : erreurs, réseau, vitesse | Chrome DevTools |
 | [`cloudflare`](https://github.com/cloudflare/skills) | Met ton site en ligne sur Cloudflare (gratuit), avec les bons réglages | Cloudflare |
 | [`stripe`](https://github.com/stripe/ai) | Ajoute les paiements Stripe proprement | Stripe |
 
-> `web-design-guidelines` et `react-best-practices` demandent **Node.js** ([nodejs.org](https://nodejs.org)). Sans Node.js, ils sont simplement sautés.
+> `web-design-guidelines` et `vercel-react-best-practices` demandent **Node.js** ([nodejs.org](https://nodejs.org)). Sans Node.js, ils sont simplement sautés.
 >
 > `astryx` demande **Node.js** et un projet **React**. `brag` demande **Node.js 22** ou plus récent.
 
@@ -175,7 +175,7 @@ Ou tape `/arsenal` pour voir le parcours complet.
 
 ## 🤖 Autres IA (Cursor, Codex, Copilot, Gemini)
 
-Les plugins sont faits pour Claude Code. Pour les autres IA, Arsenal installe les **skills** compatibles avec [`npx skills`](https://github.com/vercel-labs/skills) : `frontend-design`, `web-design-guidelines`, `react-best-practices`, `design-taste-frontend`, les skills d'Emil Kowalski, `i-have-adhd`, `ponytail`, `astryx`, `brag`, `rea-video` et `blindage`.
+Les plugins sont faits pour Claude Code. Pour les autres IA, Arsenal installe les **skills** compatibles avec [`npx skills`](https://github.com/vercel-labs/skills) : `frontend-design`, `web-design-guidelines`, `vercel-react-best-practices`, `design-taste-frontend`, les skills d'Emil Kowalski, `i-have-adhd`, `ponytail`, `astryx`, `brag`, `rea-video` et `blindage`.
 
 Il faut **Node.js** ([nodejs.org](https://nodejs.org)).
 
